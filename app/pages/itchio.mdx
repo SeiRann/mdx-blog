@@ -16,7 +16,7 @@ Then after moving to Canada, on a weekend I got a notification that Ludum Dare i
 
 I probably developed some sort of narcolepsy during that weekend, I was running on like 5 coffees and sandwiches, _not healthy_ , but it kept me energized and motivated to finish all of the work needed for the game. I got to try my hand at my worst thing **ART!!!**. I found a fork of aseprite and used it to make all of the pixelart, which is quite different from drawing with pen and paper, had to do my research to understand how to do it properly.
 
-After trying to do the art(_I would not call it art_) for the keys and the pressed keys, I worked on the actual logic of the game, which was a bit weird as Godot has some text formatable nodes, but it is still a bit glitchy. The way I did it is kind of using the < a > tag and splitting the text into <a className='text-green-500'>correct text</a>, <a className='text-red-500'>wrong text</a>, and <a className='text-white'>base text or untyped text</a> and as you type you just shift the letters in the tag that you need. **It works**, but it is a bit glitchy still. 
+After trying to do the art(_I would not call it art_) for the keys and the pressed keys, I worked on the actual logic of the game, which was a bit weird as Godot has some text formatable nodes, but it is still a bit glitchy. The way I did it is kind of using the < a > tag and splitting the text into <a className='text-green-500'>correct text</a>, <a className='text-red-500'>wrong text</a>, and <a className='text-white'>base text or untyped text</a> and as you type you just shift the letters in the tag that you need. **It works**, but it is a bit glitchy still.
 
 The metrics for the wpm used a timer and comparing the amount of words compared to the timer and based on time it calculates the wpm, it might not be the most accurate one, but like I said **it works**, and in a game jam that's what it's important. The streak is based on how many times in a row you typed correct words and it goes up by milestones, like 1x->2x after typing 10 words correctly, and it gets harder the higher the streak, but it also boosts your score. Accuracy is how accurately you typed the right letter out of all of the typed letters. And all of these metrics if you hit a milestone you open up a secret Tiny Creature, the first one is going to be **Gort**, which is also the icon of the game, for completing one full text.
 
@@ -24,4 +24,14 @@ I finished the game by doing the music in a really cool software called BOSCA CE
 
 Here is the game, you can check it out on my itch.io as well, have fun typing.
 
-<iframe width="552" src="https://itch.io/embed/3021837" frameborder="0" height="167"><a href="https://seirann.itch.io/tinytype">TinyType by SeiRann</a></iframe>
+<div className='flex items-center align-middle justify-center'>
+    <iframe
+    src="https://itch.io/embed-upload/19879399?color=8e5b36"
+    allowFullScreen=""
+    width="1080"
+    height="667"
+    >
+    <a href="https://seirann.itch.io/tinytype">Play TinyType on itch.io</a>
+    </iframe>
+
+</div>
